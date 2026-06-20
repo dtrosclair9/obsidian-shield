@@ -18,14 +18,14 @@ const windshield = products.find((p) => p.slug === "windshield-protection-film")
 // ---------------------------------------------------------------------------
 
 export const metadata: Metadata = {
-  title: "Windshield Protection Film — Rock Chip Defense for Dealer Accounts",
+  title: "Windshield Protection Film for Dealer Accounts",
   description:
     "Obsidian Shield Windshield Film stops rock chips before they spread. Optical clarity, UV blocking, no tint. High-margin add-on for PPF shops and detail centers.",
   alternates: {
     canonical: `${BASE_URL}/products/windshield-protection-film`,
   },
   openGraph: {
-    title: "Windshield Protection Film — Rock Chip Defense for Dealer Accounts | Obsidian Shield",
+    title: "Windshield Protection Film for Dealer Accounts | Obsidian Shield",
     description:
       "Obsidian Shield Windshield Film stops rock chips before they spread. Optical clarity, UV blocking, no tint. Available to dealer accounts only.",
     url: `${BASE_URL}/products/windshield-protection-film`,

@@ -99,14 +99,14 @@ const skuIcons: Record<string, JSX.Element> = {
 // ---------------------------------------------------------------------------
 
 export const metadata: Metadata = {
-  title: "Detailing Chemicals — Professional Shop Line for Dealer Accounts",
+  title: "Detailing Chemicals — Pro Shop Line for Dealers",
   description:
-    "Obsidian Shield Detailing Chemicals: five professional-grade SKUs covering foam washing, all-purpose cleaning, degreasing, quick detailing, and interior freshening. Dealer accounts only.",
+    "Obsidian Shield Detailing Chemicals: five pro-grade SKUs — foam wash, APC, degreaser, quick detailer, and air freshener. Dealer accounts only.",
   alternates: {
     canonical: `${BASE_URL}/products/detailing`,
   },
   openGraph: {
-    title: "Detailing Chemicals — Professional Shop Line for Dealer Accounts | Obsidian Shield",
+    title: "Detailing Chemicals — Pro Shop Line for Dealers | Obsidian Shield",
     description:
       "Obsidian Shield Detailing Chemicals: five professional-grade SKUs for the shop floor. Available to qualified dealer accounts.",
     url: `${BASE_URL}/products/detailing`,
