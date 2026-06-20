@@ -65,6 +65,23 @@ export function faqSchema(faqs: FAQ[]) {
 }
 
 // ---------------------------------------------------------------------------
+// itemListSchema — for product/service index pages
+// ---------------------------------------------------------------------------
+
+export function itemListSchema(items: { name: string; url: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    itemListElement: items.map((item, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: item.name,
+      url: item.url.startsWith("http") ? item.url : `${BASE_URL}${item.url}`,
+    })),
+  };
+}
+
+// ---------------------------------------------------------------------------
 // breadcrumbSchema
 // ---------------------------------------------------------------------------
 
