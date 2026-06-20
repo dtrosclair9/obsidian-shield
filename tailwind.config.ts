@@ -13,7 +13,7 @@ const config: Config = {
         body: ["var(--font-body)", "sans-serif"],
       },
       backgroundImage: {
-        "violet-glow": "radial-gradient(circle at 50% 0%, rgba(168,85,247,0.25), transparent 60%)",
+        "violet-radial": "radial-gradient(circle at 50% 0%, rgba(168,85,247,0.22), transparent 60%)",
         "chrome-text": "linear-gradient(180deg, #FFFFFF 0%, #C7CBD1 45%, #8A8F98 100%)",
       },
     },

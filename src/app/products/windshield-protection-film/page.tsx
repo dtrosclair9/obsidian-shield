@@ -326,7 +326,7 @@ export default function WindshieldPage() {
       >
         {/* Violet glow */}
         <div
-          className="absolute inset-0 bg-violet-glow opacity-60 pointer-events-none"
+          className="absolute inset-0 bg-violet-radial opacity-60 pointer-events-none"
           aria-hidden="true"
         />
         <div
