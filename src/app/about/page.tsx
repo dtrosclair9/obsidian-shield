@@ -56,7 +56,7 @@ const pillars = [
     id: "pillar-product",
     eyebrow: "The Product",
     heading: "Built to perform, not just to brand.",
-    body: "Every Obsidian Shield SKU — from the 007 Ultra PPF to the Hyper Foam wash soap — was developed with the production shop floor in mind. That means reliable results, consistent quality batch to batch, and formulations your installers can trust on a customer's flagship build. We do not private-label whatever is cheapest and put our name on it.",
+    body: "Every Obsidian Shield product — from the 007 Ultra PPF to the Hyper Foam wash soap — was developed with the production shop floor in mind. That means reliable results, consistent quality batch to batch, and formulations your installers can trust on a customer's flagship build. We do not private-label whatever is cheapest and put our name on it.",
     icon: (
       <svg
         className="w-8 h-8 text-violet"
@@ -100,7 +100,7 @@ const pillars = [
     id: "pillar-catalog",
     eyebrow: "The Catalog",
     heading: "One relationship. Three product lines.",
-    body: "PPF in three tiers, windshield protection film, and a five-SKU detailing chemical line. A dealer account covers your shop's full exterior protection stack from a single supplier. That reduces your procurement overhead and gives your customers a consistent Obsidian Shield brand experience across every product category.",
+    body: "PPF in three tiers, windshield protection film, and a five-product detailing chemical line. A dealer account covers your shop's full exterior protection stack from a single supplier. That reduces your procurement overhead and gives your customers a consistent Obsidian Shield brand experience across every product category.",
     icon: (
       <svg
         className="w-8 h-8 text-violet"
@@ -176,7 +176,7 @@ export default function AboutPage() {
             <ul className="space-y-5">
               {[
                 { stat: "3 tiers", label: "of PPF — from daily drivers to flagship builds" },
-                { stat: "5 SKUs", label: "in the detailing chemical line, covering the full shop workflow" },
+                { stat: "5 Products", label: "in the detailing chemical line, covering the full shop workflow" },
                 { stat: "$7,500", label: "non-exclusive dealer agreement, no annual purchase minimum" },
                 { stat: "Non-exclusive", label: "keep your current lines alongside ours" },
               ].map(({ stat, label }) => (

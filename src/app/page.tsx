@@ -139,7 +139,7 @@ const productCards = [
     name: "Detailing Chemicals",
     tagline: "Professional-grade chemistry built for the shop floor",
     intro:
-      "Five SKUs covering every step of the production detail process — foam washing, all-purpose cleaning, degreasing, quick detail, and interior finish.",
+      "Five products covering every step of the production detail process — foam washing, all-purpose cleaning, degreasing, quick detail, and interior finish.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} className="w-8 h-8">
         <path strokeLinecap="round" strokeLinejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15M14.25 3.104c.251.023.501.05.75.082M19.8 15a2.25 2.25 0 00.659-1.591V9m0 0l-3.75 5.5M19.8 9H20m-5.55-5.896A24.01 24.01 0 0012 3c-1.25 0-2.469.094-3.659.274" />
@@ -169,7 +169,7 @@ export default function HomePage() {
       >
         {/* Violet glow radial — always present */}
         <div
-          className="absolute inset-0 bg-violet-glow pointer-events-none"
+          className="absolute inset-0 bg-violet-radial pointer-events-none"
           aria-hidden="true"
         />
 
@@ -381,7 +381,7 @@ export default function HomePage() {
                 Branded Chemical Line Drives Repeat Orders
               </h3>
               <p className="text-chrome-dim font-body leading-relaxed">
-                Consumables are recurring revenue. Our five-SKU detailing
+                Consumables are recurring revenue. Our five-product detailing
                 chemical line covers your shop&apos;s core production steps and
                 puts a branded product on your shelf that customers ask for by
                 name — creating a reorder cycle that film alone can&apos;t build.
@@ -394,7 +394,7 @@ export default function HomePage() {
               </h3>
               <p className="text-chrome-dim font-body leading-relaxed">
                 Obsidian Shield is an active and growing brand. Dealer accounts
-                get first access to new SKUs and product line additions as we
+                get first access to new products and product line additions as we
                 expand. Getting in early means your shop benefits from launch
                 pricing and supply priority as the catalog grows.
               </p>
@@ -412,7 +412,7 @@ export default function HomePage() {
         aria-labelledby="university-heading"
       >
         {/* Violet glow accent */}
-        <div className="absolute inset-0 bg-violet-glow opacity-60 pointer-events-none" aria-hidden="true" />
+        <div className="absolute inset-0 bg-violet-radial opacity-60 pointer-events-none" aria-hidden="true" />
 
         <div className="relative z-10 container-wide">
           <div className="max-w-3xl mx-auto text-center">
@@ -599,7 +599,7 @@ export default function HomePage() {
         aria-labelledby="cta-heading"
       >
         {/* Strong violet glow for visual weight */}
-        <div className="absolute inset-0 bg-violet-glow opacity-80 pointer-events-none" aria-hidden="true" />
+        <div className="absolute inset-0 bg-violet-radial opacity-80 pointer-events-none" aria-hidden="true" />
         {/* Border top accent */}
         <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-violet to-transparent pointer-events-none" aria-hidden="true" />
 

@@ -214,7 +214,7 @@ export const products: Product[] = [
       "Air Freshener",
     ],
     specs: [
-      { label: "Line coverage", value: "5 SKUs covering core shop needs" },
+      { label: "Line coverage", value: "5 products covering core shop needs" },
       {
         label: "All Purpose Cleaner",
         value: "Versatile surface cleaner for interior and exterior use",
@@ -239,7 +239,7 @@ export const products: Product[] = [
     image: "/images/products/detailing.jpg",
     faqs: [
       {
-        q: "What SKUs are in the Obsidian Shield detailing line?",
+        q: "What products are in the Obsidian Shield detailing line?",
         a: "The line currently includes five products: All Purpose Cleaner, Hyper Foam (Pink), Quick Detailer, Heavy Duty Degreaser, and Air Freshener. Together they cover the core steps in a professional detail process — pre-wash, contact wash, decontamination, degreasing, and interior finishing.",
       },
       {
@@ -289,7 +289,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     q: "What products does Obsidian Shield offer?",
-    a: "Obsidian Shield currently offers three product lines: Paint Protection Film (in three tiers — 02 Carbon, 03 Ceramic, and 007 Ultra), Windshield Protection Film, and a five-SKU Detailing Chemical line that covers foam washing, all-purpose cleaning, degreasing, quick detailing, and interior freshening.",
+    a: "Obsidian Shield currently offers three product lines: Paint Protection Film (in three tiers — 02 Carbon, 03 Ceramic, and 007 Ultra), Windshield Protection Film, and a five-product Detailing Chemical line that covers foam washing, all-purpose cleaning, degreasing, quick detailing, and interior freshening.",
   },
   {
     q: "Where is Obsidian Shield based?",

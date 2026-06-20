@@ -305,7 +305,7 @@ export default function PPFPage() {
                   "Non-exclusive agreement — keep your current lines",
                   "No annual purchase minimum",
                   "Direct dealer support for product and installation questions",
-                  "Early access to new SKUs as the catalog expands",
+                  "Early access to new products as the catalog expands",
                 ].map((item) => (
                   <li
                     key={item}
@@ -376,7 +376,7 @@ export default function PPFPage() {
       >
         {/* Violet glow */}
         <div
-          className="absolute inset-0 bg-violet-glow opacity-60 pointer-events-none"
+          className="absolute inset-0 bg-violet-radial opacity-60 pointer-events-none"
           aria-hidden="true"
         />
         <div

@@ -107,7 +107,7 @@ const productCards = [
     name: "Detailing Chemicals",
     tagline: "Professional-grade chemistry built for the shop floor",
     description:
-      "Five SKUs covering the complete production detail process — foam washing, all-purpose cleaning, degreasing, quick detail, and interior finish. Branded consumables that drive repeat dealer orders.",
+      "Five products covering the complete production detail process — foam washing, all-purpose cleaning, degreasing, quick detail, and interior finish. Branded consumables that drive repeat dealer orders.",
     icon: (
       <svg
         viewBox="0 0 24 24"
@@ -127,7 +127,7 @@ const productCards = [
     highlights: [
       "All Purpose Cleaner, Hyper Foam (Pink), Quick Detailer",
       "Heavy Duty Degreaser and Air Freshener",
-      "Five SKUs — complete shop coverage",
+      "Five products — complete shop coverage",
     ],
   },
 ];
@@ -266,7 +266,7 @@ export default function ProductsIndexPage() {
       >
         {/* Violet glow accent */}
         <div
-          className="absolute inset-0 bg-violet-glow opacity-50 pointer-events-none"
+          className="absolute inset-0 bg-violet-radial opacity-50 pointer-events-none"
           aria-hidden="true"
         />
         <div

@@ -101,14 +101,14 @@ const skuIcons: Record<string, JSX.Element> = {
 export const metadata: Metadata = {
   title: "Detailing Chemicals — Pro Shop Line for Dealers",
   description:
-    "Obsidian Shield Detailing Chemicals: five pro-grade SKUs — foam wash, APC, degreaser, quick detailer, and air freshener. Dealer accounts only.",
+    "Obsidian Shield Detailing Chemicals: five pro-grade formulas — foam wash, APC, degreaser, quick detailer, and air freshener. Dealer accounts only.",
   alternates: {
     canonical: `${BASE_URL}/products/detailing`,
   },
   openGraph: {
     title: "Detailing Chemicals — Pro Shop Line for Dealers | Obsidian Shield",
     description:
-      "Obsidian Shield Detailing Chemicals: five professional-grade SKUs for the shop floor. Available to qualified dealer accounts.",
+      "Obsidian Shield Detailing Chemicals: five professional-grade formulas for the shop floor. Available to qualified dealer accounts.",
     url: `${BASE_URL}/products/detailing`,
     images: [
       {
@@ -154,7 +154,7 @@ export default function DetailingPage() {
       </Section>
 
       {/* ── PRODUCT LINEUP IMAGE ───────────────────────────────────── */}
-      <Section id="detailing-lineup" eyebrow="The Line" heading="Five SKUs. Every Core Shop Need." className="bg-obsidian-surface">
+      <Section id="detailing-lineup" eyebrow="The Line" heading="Five Products. Every Core Shop Need." className="bg-obsidian-surface">
         <p className="text-chrome-dim font-body text-lg leading-relaxed mb-10 max-w-3xl">
           Obsidian Shield&apos;s detailing chemical line is built to cover a
           production shop from start to finish — pre-wash through interior
@@ -264,9 +264,9 @@ export default function DetailingPage() {
               <p className="section-label mb-4">What Dealers Get</p>
               <ul className="space-y-3 flex-1">
                 {[
-                  "Five SKUs covering foam wash, APC, degreasing, quick detailing, and freshening",
+                  "Five products covering foam wash, APC, degreasing, quick detailing, and freshening",
                   "Branded packaging suited to shop use and retail shelving",
-                  "Dealer pricing on all SKUs — same account as PPF and windshield film",
+                  "Dealer pricing on all products — same account as PPF and windshield film",
                   "No minimum order quantity — reorder on your schedule",
                   "Direct dealer support for product questions and bulk pricing",
                   "Compatible formulations for use alongside PPF and ceramic-coated surfaces",
@@ -315,7 +315,7 @@ export default function DetailingPage() {
       >
         {/* Violet glow */}
         <div
-          className="absolute inset-0 bg-violet-glow opacity-60 pointer-events-none"
+          className="absolute inset-0 bg-violet-radial opacity-60 pointer-events-none"
           aria-hidden="true"
         />
         <div
@@ -334,7 +334,7 @@ export default function DetailingPage() {
           <p className="text-chrome-dim font-body text-lg leading-relaxed mb-10">
             Obsidian Shield Detailing Chemicals are available to qualified dealer
             accounts only. Apply once — unlock dealer pricing across the full catalog
-            including PPF, windshield film, and the complete five-SKU chemical line.
+            including PPF, windshield film, and the complete five-product chemical line.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
             <Link
