@@ -5,7 +5,7 @@ import { Section } from "@/components/Section";
 import { BASE_URL, business } from "@/data/site";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Obsidian Shield",
+  title: "Privacy Policy",
   description:
     "Privacy Policy for Obsidian Shield — how we collect, use, and protect information submitted through our website.",
   alternates: { canonical: `${BASE_URL}/privacy` },

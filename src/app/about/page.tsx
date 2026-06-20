@@ -8,7 +8,7 @@ import { business, BASE_URL } from "@/data/site";
 export const metadata: Metadata = {
   title: "About Obsidian Shield — B2B Automotive Protection Brand",
   description:
-    "Obsidian Shield is a dealer-exclusive automotive protection brand founded by Dax Normand in Baton Rouge, LA. PPF, windshield film, and detailing chemicals built for serious shops.",
+    "Obsidian Shield is a dealer-only automotive protection brand founded by Dax Normand in Baton Rouge, LA. PPF, windshield film, and detailing chemicals built for serious shops.",
   alternates: { canonical: `${BASE_URL}/about` },
   openGraph: {
     title: "About Obsidian Shield | Baton Rouge, LA",
@@ -25,7 +25,7 @@ const aboutSchema = {
   name: "About Obsidian Shield",
   url: `${BASE_URL}/about`,
   description:
-    "Obsidian Shield is a B2B automotive protection brand — dealer-exclusive PPF, windshield film, and detailing chemicals — founded by Dax Normand in Baton Rouge, Louisiana.",
+    "Obsidian Shield is a B2B automotive protection brand — dealer-only PPF, windshield film, and detailing chemicals — founded by Dax Normand in Baton Rouge, Louisiana.",
   mainEntity: {
     "@type": "Organization",
     name: business.name,
@@ -127,7 +127,7 @@ export default function AboutPage() {
 
       <PageHero
         title="About Obsidian Shield"
-        subtitle="A dealer-exclusive automotive protection brand — built in Baton Rouge, distributed nationally."
+        subtitle="A dealer-only automotive protection brand — built in Baton Rouge, distributed nationally."
         crumbs={[
           { name: "Home", url: `${BASE_URL}/` },
           { name: "About", url: `${BASE_URL}/about` },
