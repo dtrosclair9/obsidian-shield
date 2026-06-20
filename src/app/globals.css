@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+
+  ::selection {
+    background-color: #A855F7;
+    color: #ffffff;
+  }
+}
+
+@layer components {
+  .chrome-heading {
+    @apply bg-chrome-text bg-clip-text text-transparent font-display uppercase tracking-tight;
+  }
+
+  .btn-violet {
+    @apply bg-violet hover:bg-violet-deep text-white font-display uppercase tracking-wide px-6 py-3 rounded transition-colors duration-200 inline-block;
+  }
+
+  .btn-outline {
+    @apply border-2 border-violet text-violet hover:bg-violet hover:text-white font-display uppercase tracking-wide px-6 py-3 rounded transition-colors duration-200 inline-block;
+  }
+
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-label {
+    @apply text-violet uppercase tracking-widest text-sm font-display;
+  }
+}
