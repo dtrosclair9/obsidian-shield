@@ -324,7 +324,7 @@ export const dealerFaqs: FAQ[] = [
   },
   {
     q: "What is included in the $7,500 dealer agreement?",
-    a: "The $7,500 agreement establishes your dealer account and unlocks dealer pricing across our full product catalog — PPF, windshield film, and detailing chemicals. It is a one-time onboarding cost, not an annual fee or a per-product charge. Contact us to discuss what is included in your specific agreement.",
+    a: "The $7,500 agreement establishes your dealer account and unlocks dealer pricing across our full product catalog — PPF, windshield film, and detailing chemicals. There is no annual purchase minimum attached to it. Contact us to discuss the full terms of your specific agreement.",
   },
   {
     q: "Is there a minimum order I have to place each month or quarter?",
