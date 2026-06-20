@@ -15,6 +15,7 @@ export const metadata: Metadata = {
     description:
       "Reach out to discuss the Obsidian Shield dealer program — PPF, windshield film, and detailing chemicals. Call (985) 227-2591 or send a message.",
     url: `${BASE_URL}/contact`,
+    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
   },
 };
 

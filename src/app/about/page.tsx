@@ -13,8 +13,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About Obsidian Shield | Baton Rouge, LA",
     description:
-      "Founded by Dax Normand in Baton Rouge, Obsidian Shield is a dealer-exclusive brand delivering PPF, windshield film, and detailing chemicals to professional automotive shops.",
+      "Founded by Dax Normand in Baton Rouge, Obsidian Shield is a dealer-only brand delivering PPF, windshield film, and detailing chemicals to professional automotive shops.",
     url: `${BASE_URL}/about`,
+    images: [{ url: "/images/og-image.jpg", width: 1200, height: 630 }],
   },
 };
 
