@@ -36,7 +36,7 @@ export const nav = [
   },
   {
     label: "Windshield Film",
-    href: "/products/windshield",
+    href: "/products/windshield-protection-film",
     parent: "Products",
   },
   {
@@ -44,7 +44,7 @@ export const nav = [
     href: "/products/detailing",
     parent: "Products",
   },
-  { label: "Dealer Program", href: "/dealer" },
+  { label: "Dealer Program", href: "/become-a-dealer" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ] as const;
@@ -52,7 +52,7 @@ export const nav = [
 // Flat top-level nav for the header (dropdowns handled separately)
 export const topNav = [
   { label: "Products", href: "/products" },
-  { label: "Dealer Program", href: "/dealer" },
+  { label: "Dealer Program", href: "/become-a-dealer" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ] as const;
@@ -60,7 +60,7 @@ export const topNav = [
 // Products sub-nav for the "Products" dropdown
 export const productsNav = [
   { label: "Paint Protection Film", href: "/products/ppf" },
-  { label: "Windshield Film", href: "/products/windshield" },
+  { label: "Windshield Film", href: "/products/windshield-protection-film" },
   { label: "Detailing Chemicals", href: "/products/detailing" },
 ] as const;
 
@@ -152,7 +152,7 @@ export const products: Product[] = [
   // Windshield Protection Film
   // ------------------------------------------------------------------
   {
-    slug: "windshield",
+    slug: "windshield-protection-film",
     line: "windshield",
     name: "Windshield Protection Film",
     tagline: "Optical clarity that stops rock chips before they spread",
