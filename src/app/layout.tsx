@@ -1,8 +1,11 @@
 import type { Metadata } from 'next'
 import { Oswald, Inter } from 'next/font/google'
 import './globals.css'
-import Header from '@/components/Header'
+import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
+import { JsonLd } from '@/components/JsonLd'
+import { organizationSchema } from '@/lib/schema'
+import { BASE_URL } from '@/data/site'
 
 const display = Oswald({
   subsets: ['latin'],
@@ -18,36 +21,44 @@ const body = Inter({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://obsidianshield.com'),
+  metadataBase: new URL(BASE_URL),
   title: {
-    default: 'Obsidian Shield | Window Tinting in CLIENT_CITY, CLIENT_STATE',
+    default: 'Obsidian Shield — Premium PPF & Detailing for Dealers',
     template: '%s | Obsidian Shield',
   },
   description:
-    'Obsidian Shield offers professional window tinting, paint protection film, and ceramic coating services. Serving CLIENT_CITY and surrounding areas.',
+    'Obsidian Shield supplies Paint Protection Film, Windshield Protection Film, and professional Detailing Chemicals exclusively to qualified dealers. Non-exclusive, no-minimum dealer agreements.',
   keywords: [
-    'window tinting CLIENT_CITY',
-    'paint protection film CLIENT_CITY',
-    'ceramic coating CLIENT_CITY',
+    'paint protection film dealer',
+    'PPF distributor',
+    'windshield protection film wholesale',
+    'detailing chemicals dealer program',
     'Obsidian Shield',
+    'auto dealer PPF program',
   ],
   authors: [{ name: 'Obsidian Shield' }],
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://obsidianshield.com',
+    url: BASE_URL,
     siteName: 'Obsidian Shield',
+    title: 'Obsidian Shield — Premium PPF & Detailing for Dealers',
+    description:
+      'Premium Paint Protection Film, Windshield Film, and Detailing Chemicals for qualified dealers. Non-exclusive. No annual minimum.',
     images: [
       {
         url: '/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Obsidian Shield – Professional Window Tinting & Paint Protection',
+        alt: 'Obsidian Shield — Premium PPF & Detailing for Dealers',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
+    title: 'Obsidian Shield — Premium PPF & Detailing for Dealers',
+    description:
+      'Premium Paint Protection Film, Windshield Film, and Detailing Chemicals for qualified dealers.',
   },
   robots: {
     index: true,
@@ -66,7 +77,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="bg-obsidian text-chrome font-body antialiased">
-        <Header />
+        <JsonLd data={organizationSchema()} />
+        <Nav />
         <main>{children}</main>
         <Footer />
       </body>
