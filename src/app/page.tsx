@@ -236,6 +236,9 @@ export default function HomePage() {
         aria-labelledby="wedge-heading"
       >
         <div className="container-wide">
+          <h2 id="wedge-heading" className="sr-only">
+            Why dealers choose Obsidian Shield
+          </h2>
           <div className="grid gap-8 lg:grid-cols-3">
             {[
               {
@@ -255,12 +258,9 @@ export default function HomePage() {
                 key={item.title}
                 className="bg-obsidian-elevated rounded-lg p-8 border border-violet/20 hover:border-violet/50 transition-colors duration-200"
               >
-                <h2
-                  id="wedge-heading"
-                  className="chrome-heading text-2xl md:text-3xl mb-4"
-                >
+                <h3 className="chrome-heading text-2xl md:text-3xl mb-4">
                   {item.title}
-                </h2>
+                </h3>
                 <p className="text-chrome-dim font-body leading-relaxed">
                   {item.body}
                 </p>
@@ -431,8 +431,9 @@ export default function HomePage() {
             </p>
             <p className="text-chrome-dim font-body text-lg leading-relaxed mb-10">
               Whether your team is setting up a PPF service for the first time or
-              refining a production detailing workflow, the University gives you
-              the resources to do it right — included with your dealer account.
+              refining a production detailing workflow, the University gives your
+              team the resources to install with confidence — included with your
+              dealer account.
             </p>
             <Link href="/obsidian-university" className="btn-violet px-8 py-4 text-base lg:text-lg">
               Explore the University
