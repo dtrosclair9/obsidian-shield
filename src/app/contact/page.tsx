@@ -50,8 +50,8 @@ export default function ContactPage() {
         title="Contact Us"
         subtitle="Dealer inquiries, product questions, and program details — we are happy to talk."
         crumbs={[
-          { name: "Home", url: `${BASE_URL}/` },
-          { name: "Contact", url: `${BASE_URL}/contact` },
+          { name: "Home", url: "/" },
+          { name: "Contact", url: "/contact" },
         ]}
       />
 

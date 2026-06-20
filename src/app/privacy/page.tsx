@@ -25,8 +25,8 @@ export default function PrivacyPage() {
         title="Privacy Policy"
         subtitle="How we collect, use, and protect your information."
         crumbs={[
-          { name: "Home", url: `${BASE_URL}/` },
-          { name: "Privacy Policy", url: `${BASE_URL}/privacy` },
+          { name: "Home", url: "/" },
+          { name: "Privacy Policy", url: "/privacy" },
         ]}
       />
 

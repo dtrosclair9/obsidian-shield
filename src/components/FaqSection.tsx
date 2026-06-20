@@ -7,8 +7,9 @@
 //   - Each trigger is a <button> (native keyboard focus + Enter/Space activation)
 //   - aria-expanded reflects open/closed state
 //   - Answer panel has role="region" and is associated to its button via aria-labelledby
-//   - Hidden panels use aria-hidden + height-0/overflow-hidden (not display:none,
-//     so CSS transitions work without breaking AT)
+//   - Open/closed state is conveyed by aria-expanded on the trigger button
+//   - Collapsed panels use max-h-0/overflow-hidden (not display:none) so CSS
+//     transitions work; aria-hidden is intentionally NOT set on the region
 
 import { useState } from "react";
 import { JsonLd } from "@/components/JsonLd";

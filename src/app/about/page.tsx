@@ -129,8 +129,8 @@ export default function AboutPage() {
         title="About Obsidian Shield"
         subtitle="A dealer-only automotive protection brand — built in Baton Rouge, distributed nationally."
         crumbs={[
-          { name: "Home", url: `${BASE_URL}/` },
-          { name: "About", url: `${BASE_URL}/about` },
+          { name: "Home", url: "/" },
+          { name: "About", url: "/about" },
         ]}
       />
 
