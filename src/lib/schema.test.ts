@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { faqSchema, breadcrumbSchema, organizationSchema, productSchema } from "./schema";
+import { faqSchema, breadcrumbSchema, organizationSchema, productSchema, itemListSchema } from "./schema";
 import { products } from "@/data/site";
 import type { FAQ } from "@/data/site";
 
@@ -141,5 +141,32 @@ describe("productSchema", () => {
     const result = productSchema(ppf) as Record<string, unknown>;
     expect(result["offers"]).toBeUndefined();
     expect(result["price"]).toBeUndefined();
+  });
+});
+
+describe("itemListSchema", () => {
+  const items = [
+    { name: "Paint Protection Film", url: "/products/ppf" },
+    { name: "Windshield Protection Film", url: "/products/windshield-protection-film" },
+    { name: "Detailing", url: "https://example.com/products/detailing" },
+  ];
+
+  it("returns @type ItemList with one element per item", () => {
+    const result = itemListSchema(items);
+    expect(result["@type"]).toBe("ItemList");
+    expect(result.itemListElement.length).toBe(items.length);
+  });
+
+  it("assigns 1-indexed positions", () => {
+    const result = itemListSchema(items);
+    result.itemListElement.forEach((el, i) => {
+      expect(el.position).toBe(i + 1);
+    });
+  });
+
+  it("makes relative urls absolute and leaves absolute urls untouched", () => {
+    const result = itemListSchema(items);
+    expect(result.itemListElement[0].url).toMatch(/^https?:\/\/.+\/products\/ppf$/);
+    expect(result.itemListElement[2].url).toBe("https://example.com/products/detailing");
   });
 });

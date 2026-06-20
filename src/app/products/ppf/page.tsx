@@ -393,7 +393,7 @@ export default function PPFPage() {
             Dealers Order at Wholesale
           </h2>
           <p className="text-chrome-dim font-body text-lg leading-relaxed mb-10">
-            Obsidian Shield PPF is available exclusively to qualified dealer accounts.
+            Obsidian Shield PPF is available to qualified dealer accounts only.
             Non-exclusive agreement. No annual minimum. Apply once — unlock the full
             catalog including windshield film and detailing chemicals.
           </p>
