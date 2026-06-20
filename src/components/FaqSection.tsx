@@ -46,7 +46,7 @@ export function FaqSection({ faqs, heading = "Frequently Asked Questions" }: Faq
             const buttonId = `faq-btn-${i}`;
 
             return (
-              <div key={i} className="py-1">
+              <div key={faq.q} className="py-1">
                 <dt>
                   <button
                     id={buttonId}
@@ -80,7 +80,6 @@ export function FaqSection({ faqs, heading = "Frequently Asked Questions" }: Faq
                   id={panelId}
                   role="region"
                   aria-labelledby={buttonId}
-                  aria-hidden={!isOpen}
                   className={`overflow-hidden transition-all duration-200 ${
                     isOpen ? "max-h-[1000px] opacity-100" : "max-h-0 opacity-0"
                   }`}

@@ -23,7 +23,7 @@ export function PageHero({ title, subtitle, crumbs, bgImage }: PageHeroProps) {
   return (
     <>
       {/* Auto-emit breadcrumb schema — pages never hand-code this */}
-      <JsonLd data={breadcrumbSchema(crumbs)} />
+      {crumbs.length > 0 && <JsonLd data={breadcrumbSchema(crumbs)} />}
 
       <header
         className="relative bg-obsidian overflow-hidden"

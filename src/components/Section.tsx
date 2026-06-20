@@ -15,7 +15,7 @@ export function Section({ id, eyebrow, heading, children, className = "" }: Sect
   return (
     <section
       id={id}
-      aria-labelledby={heading ? `${id ?? "section"}-heading` : undefined}
+      aria-labelledby={heading && id ? `${id}-heading` : undefined}
       className={`py-16 md:py-20 lg:py-24 ${className}`}
     >
       <div className="container-wide">
@@ -26,7 +26,7 @@ export function Section({ id, eyebrow, heading, children, className = "" }: Sect
             )}
             {heading && (
               <h2
-                id={`${id ?? "section"}-heading`}
+                id={id ? `${id}-heading` : undefined}
                 className="chrome-heading text-3xl md:text-4xl lg:text-5xl"
               >
                 {heading}
