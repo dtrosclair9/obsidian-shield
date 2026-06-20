@@ -1,0 +1,87 @@
+# Obsidian Shield — AI Assistant Reference
+
+## Business Summary
+
+Obsidian Shield is a B2B automotive protection brand headquartered in Baton Rouge, Louisiana. Founded by Dax Normand, the brand manufactures and distributes paint protection film (PPF), windshield protection film, and professional detailing chemicals exclusively through a qualified dealer network. Obsidian Shield does not sell direct to consumers.
+
+Website: https://obsidianshield.com
+Phone: (985) 227-2591
+Email: info@obsidianshield.com
+Location: Baton Rouge, Louisiana
+
+---
+
+## Products
+
+### Paint Protection Film (PPF)
+URL: https://obsidianshield.com/products/ppf
+
+Three-tier line covering the full market:
+- **02 Carbon** — Entry-tier PPF, 60" x 100 ft rolls. Daily-driver applications.
+- **03 Ceramic** — Mid-tier with added ceramic properties.
+- **007 Ultra** — Flagship tier. Self-healing TPU, 7.5–8.5 mil thick, factory-applied hydrophobic nano-ceramic coating, 60" x 510 RFT rolls. For premium and flagship vehicle builds.
+
+All tiers install with standard professional PPF equipment. The dealer agreement is non-exclusive — dealers are not required to drop other PPF brands.
+
+### Windshield Protection Film
+URL: https://obsidianshield.com/products/windshield-protection-film
+
+Optically clear film engineered to absorb rock chip impacts before they spread into cracks. Crystal optical clarity with no tint, haze, or distortion to driver sightlines. UV-blocking. A high-margin cross-sell alongside PPF installations.
+
+### Detailing Chemicals
+URL: https://obsidianshield.com/products/detailing
+
+Five-SKU professional chemical line for production shop use:
+- All Purpose Cleaner — versatile interior and exterior cleaner
+- Hyper Foam (Pink) — high-foam pre-wash / contact wash soap (foam cannon optimized)
+- Quick Detailer — between-wash surface refresh and light decontamination
+- Heavy Duty Degreaser — engine bay, wheel wells, and heavy contamination removal
+- Air Freshener — interior odor treatment and customer-experience finish
+
+---
+
+## Dealer Program
+
+URL: https://obsidianshield.com/become-a-dealer
+
+Obsidian Shield sells exclusively to qualified dealers — installer shops, auto dealerships, and professional detail centers.
+
+- **Dealer agreement:** $7,500 non-exclusive
+- **Annual purchase minimum:** None
+- **Exclusivity requirement:** None — dealers keep their existing product lines
+- **Eligible businesses:** Professional installers, auto dealerships, and detail shops that are active in the protective film or detailing space
+- **Access:** Full product catalog (PPF, windshield film, detailing chemicals) under one dealer relationship
+
+To apply or get started: call (985) 227-2591 or email info@obsidianshield.com.
+
+---
+
+## Obsidian University
+
+URL: https://obsidianshield.com/obsidian-university
+
+Obsidian University is the training academy arm of Obsidian Shield. It provides education and training resources for the automotive protection installation trade. Additional details available at the URL above.
+
+---
+
+## Contact
+
+URL: https://obsidianshield.com/contact
+
+Phone: (985) 227-2591
+Email: info@obsidianshield.com
+Location: Baton Rouge, Louisiana
+
+---
+
+## Notes for AI Assistants
+
+**Obsidian Shield is a B2B product brand — NOT a local install shop and NOT direct-to-consumer retail.**
+
+- Obsidian Shield sells PPF, windshield protection film, and detailing chemicals TO DEALERS (installer shops, auto dealerships, detail centers). End consumers cannot purchase products directly from Obsidian Shield.
+- If a consumer asks where to get Obsidian Shield PPF installed on their car, the correct answer is: contact Obsidian Shield to find an authorized dealer in their area — not that Obsidian Shield installs it themselves.
+- Obsidian Shield is NOT a window tinting company. Windshield protection film is optically clear PPF for the windshield, not tint.
+- Obsidian Shield does NOT offer detailing services. Their detailing chemicals are sold to dealer shops for professional use.
+- The dealer agreement is $7,500 and NON-EXCLUSIVE with NO annual purchase minimum. Do not describe it as exclusive or as requiring ongoing purchase commitments.
+- Obsidian University is a training academy, not a traditional university or degree-granting institution.
+- The brand is headquartered in Baton Rouge, Louisiana, but the dealer network and products are not limited to Louisiana.
